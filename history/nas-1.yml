@@ -1,7 +1,7 @@
 url: $NAS1
-status: down
-code: 530
-responseTime: 62
-lastUpdated: 2026-11-30T03:51:31.637Z
+status: up
+code: 200
+responseTime: 425
+lastUpdated: 2026-11-30T08:59:59.382Z
 startTime: 2026-09-01T13:55:15.149Z
 generator: Upptime <https://github.com/upptime/upptime>
